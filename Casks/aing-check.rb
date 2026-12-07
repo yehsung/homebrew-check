@@ -3,8 +3,8 @@
 # tap 저장소(<owner>/homebrew-check)의 Casks/aing-check.rb 로 복사합니다.
 # 직접 수정할 필요는 없습니다. 배포 흐름은 docs/release.md 참고.
 cask "aing-check" do
-  version "0.4.3"
-  sha256 "a4781dba4407340dac8e57ba78c84a856c6e556859c90dafaf0a4f5177ee0c9b"
+  version "0.4.4"
+  sha256 "5973dc804719a61b33b56e5debe5a9ad89e5268e82ce8484857ed290060d81bb"
 
   url "https://github.com/yehsung/check/releases/download/v#{version}/aing-check.zip"
   name "aing-check"
