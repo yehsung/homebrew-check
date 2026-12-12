@@ -3,13 +3,13 @@
 # tap 저장소(<owner>/homebrew-check)의 Casks/aing-check.rb 로 복사합니다.
 # 직접 수정할 필요는 없습니다. 배포 흐름은 docs/release.md 참고.
 cask "aing-check" do
-  version "0.4.5"
-  sha256 "3549473ed13fe00ca7641864a1db045bf892f80bc160ae9fcc5383dd64413879"
+  version "0.4.6"
+  sha256 "b0da3793b835f29e924cd120104635f19299d07bf1cbf18356885002b5292e9b"
 
   url "https://github.com/yehsung/check/releases/download/v#{version}/aing-check.zip"
   name "aing-check"
-  desc "Menu bar work-status and timer utility for small Mac teams"
-  homepage "https://github.com/yehsung/check"
+  desc "Menu bar work timer with groups, chat and mini-games"
+  homepage "https://aing-check.vercel.app"
 
   depends_on macos: :sonoma
 
